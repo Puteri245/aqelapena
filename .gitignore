@@ -1,0 +1,18 @@
+# Database credentials
+.env
+.env.*
+!.env.example
+
+# Local configuration (jika mengandungi credentials)
+config.php
+db.php
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+.idea/
